@@ -1,0 +1,117 @@
+@import url("https://fonts.googleapis.com/css2?family=Paytone+One&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Days+One&display=swap");
+
+:root {
+    --dark-blue: #0b0d22; 
+    --text-color: #cfd6dd;
+    --accent-color: #3c648d;
+    --font-family: 'days one';
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background: linear-gradient(135deg, #0b0d22 0%, #010407 100%);
+  color: #f0f0f0;
+  font-family: "days One", sans-serif;
+}
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 60px;
+  background-color: transparent;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.logo img {
+  width: 350px;
+  height: auto;
+  padding: 20px;
+}
+
+.logo span {
+  font-weight: bold;
+  color: white;
+  line-height: 1.1;
+}
+
+.menu a {
+  color: #cccccc;
+  margin: 0 20px;
+  text-decoration: none;
+  font-weight: 500;
+  font-family: "Days One";
+  opacity: 0.8;
+  transition: opacity 0.2s;
+}
+
+.menu a:hover {
+  color: #ffffff;
+}
+
+.login-btn {
+  font-family: 'Days One', sans-serif;
+  padding: 10px 18px;
+  border: 1px solid #fff;
+  background: transparent;
+  color: #bec5cc;
+  border-radius: 6px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.login-btn:hover {
+  background-color: #173a5c73;
+  border-color: #ffffff;
+  color: #ffffff;
+}
+
+.hero {
+  width: 662px;
+  height: 334px;
+  color: rgba(162, 162, 162, 0.92);
+  font-family: "Paytone One";
+  font-size: 64px;
+  font-style: normal;
+  font-weight: 400;
+  line-height: normal;
+}
+
+.hero-texto {
+  width: 451px;
+  height: 124px;
+
+  color: rgba(255, 255, 255, 0.59);
+
+  font-family: "Days One";
+  font-size: 23px;
+  font-style: normal;
+  font-weight: 400;
+  line-height: normal;
+  margin-left: 10rem;
+  margin-top: 5rem;
+}
+
+.hero-texto h1 {
+  font-size: 48px;
+  font-weight: bold;
+  margin-bottom: 20px;
+  line-height: 1.2;
+}
+
+.hero-imagens img {
+  width: 80rem;
+ margin-top: -22rem;
+  margin-left: 30rem;
+}
