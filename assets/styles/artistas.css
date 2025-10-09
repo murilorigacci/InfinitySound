@@ -1,7 +1,7 @@
 :root {
     --background-color: #0d0d1b; /* Fundo azul-escuro/quase preto */
     --text-color: #ffffff;      /* Cor do texto branco */
-    --primary-color: #00bcd4;   /* Cor do logo 'Infinity Sound' (exemplo de um azul claro) */
+    --primary-color: #01bdd6;   /* Cor do logo 'Infinity Sound' (exemplo de um azul claro) */
     --font-family-title: 'Arial Black', sans-serif; /* Fonte para títulos maiores */
     --font-family-body: 'Arial', sans-serif;        /* Fonte padrão */
 }
