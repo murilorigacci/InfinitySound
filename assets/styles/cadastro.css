@@ -1,0 +1,236 @@
+@import url("https://fonts.googleapis.com/css2?family=Paytone+One&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Days+One&display=swap");
+
+:root {
+  --dark-blue: #0b0d22;
+  --text-color: #cfd6dd;
+  --accent-color: #3c648d;
+  --font-family: "Days One", sans-serif;
+  --card-bg: rgba(11, 24, 42, 0.72);
+}
+
+/* reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html,
+body {
+  height: 100%;
+}
+
+body {
+  /* match login background image and color */
+  background-color: #120A2F;
+  background-image: url("../images/Gemini_Generated_Image_txals6txals6txal.png");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  color: #E0E0E0;
+  font-family: var(--font-family);
+}
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 60px;
+  background-color: transparent;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.logo img {
+   width: 350px;
+  height: auto;
+  padding: 20px;
+}
+
+.menu a {
+  color: #cccccc;
+  margin: 0 20px;
+  text-decoration: none;
+  font-weight: 500;
+  font-family: var(--font-family);
+  opacity: 0.8;
+  transition: opacity 0.2s;
+}
+
+.login-btn {
+  font-family: var(--font-family);
+  padding: 10px 18px;
+  border: 1px solid #fff;
+  background: transparent;
+  color: #bec5cc;
+  border-radius: 6px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.login-btn:hover {
+  background-color: #173a5c73;
+  border-color: #ffffff;
+  color: #ffffff;
+}
+
+.nav-btn {
+  font-family: var(--font-family);
+  padding: 8px 14px;
+  border: 1px solid transparent;
+  background: transparent;
+  color: #cccccc;
+  border-radius: 6px;
+  font-weight: 600;
+  cursor: pointer;
+  margin-left: 8px;
+  text-decoration: none;
+}
+
+.nav-btn:hover {
+  color: #ffffff;
+  border-color: rgba(255, 255, 255, 0.08);
+  background-color: rgba(255, 255, 255, 0.02);
+}
+
+/* cadastro card centered */
+.page-bg {
+  position: relative;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+}
+.top-left-logo {
+  position: absolute;
+  left: 48px;
+  top: 28px;
+}
+.top-left-logo img {
+  width: 350px;
+  height: auto;
+  padding: 20px;
+}
+
+.card {
+  position: relative;
+  z-index: 30;
+  width: 680px;
+  max-width: 92%;
+  background: var(--card-bg);
+  border-radius: 28px;
+  padding: 48px 56px;
+  box-shadow: 0 10px 40px rgba(2, 6, 12, 0.6);
+  backdrop-filter: blur(6px);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.card-title {
+  letter-spacing: 1px;
+  color: #e9f3ff;
+  margin-bottom: 18px;
+  font-weight: 700;
+}
+
+.register-form {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+.register-form input {
+  width: 100%;
+  padding: 14px 18px;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.04);
+  border: 1px solid rgba(255, 255, 255, 0.04);
+  color: #eaf0f7;
+  font-size: 15px;
+}
+.register-form input::placeholder {
+  color: rgba(234, 240, 247, 0.6);
+}
+
+.primary-btn {
+  margin-top: 6px;
+  background: var(--accent-color);
+  color: white;
+  border: none;
+  padding: 12px 28px;
+  border-radius: 999px;
+  font-weight: 800;
+  letter-spacing: 1px;
+  cursor: pointer;
+}
+.primary-btn:hover {
+  filter: brightness(1.05);
+}
+
+.socials{
+  display:flex;
+  justify-content:space-between;
+  width:100%;
+  padding:0 40px;
+  box-sizing:border-box;
+  margin-top:22px;
+  margin-bottom:30px;
+}
+.social{
+  width:60px;
+  height:60px;
+  border-radius:50%;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  font-size:28px;
+  color:#fff;
+  text-decoration:none;
+  font-weight:700;
+  transition:opacity 0.3s;
+  cursor:pointer;
+  border:none;
+}
+.social img{width:40px;height:auto;display:block}
+.social.apple{background-color:#000000}
+.social.fb{background-color:#3B5998}
+.social.google{background-color:#000000}
+
+.bg-illustration {
+  position: absolute;
+  right: -6%;
+  top: 6%;
+  width: 780px;
+  height: 680px;
+  background-image: url("../assets/images/computador.webp");
+  background-size: cover;
+  background-position: center;
+  opacity: 0.12;
+  filter: grayscale(20%);
+  z-index: 10;
+}
+
+@media (max-width: 720px) {
+  .card {
+    padding: 28px 20px;
+  }
+  .top-left-logo {
+    left: 18px;
+  }
+  .register-form input {
+    padding: 12px;
+  }
+  .social {
+    padding: 8px 12px;
+  }
+  .navbar {
+    padding: 10px 20px;
+  }
+}
