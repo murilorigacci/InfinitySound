@@ -22,13 +22,12 @@ body {
 }
 
 body {
-  /* match login background image and color */
-  background-color: #120A2F;
+  background-color: #120a2f;
   background-image: url("../images/Gemini_Generated_Image_txals6txals6txal.png");
   background-size: cover;
   background-position: center;
   background-repeat: no-repeat;
-  color: #E0E0E0;
+  color: #e0e0e0;
   font-family: var(--font-family);
 }
 
@@ -47,7 +46,7 @@ body {
 }
 
 .logo img {
-   width: 350px;
+  width: 350px;
   height: auto;
   padding: 20px;
 }
@@ -160,48 +159,74 @@ body {
 }
 
 .primary-btn {
-  margin-top: 6px;
-  background: var(--accent-color);
-  color: white;
+  display: inline-block;
+  margin: 12px auto 0;
+  background: linear-gradient(90deg, #2f69a0, #5aa0e6);
+  color: #fff;
   border: none;
-  padding: 12px 28px;
+  padding: 10px 20px;
   border-radius: 999px;
   font-weight: 800;
-  letter-spacing: 1px;
+  letter-spacing: 0.6px;
+  font-size: 0.95rem;
   cursor: pointer;
+  box-shadow: 0 8px 20px rgba(47, 105, 160, 0.18);
+  text-align: center;
+  transition: transform 0.15s ease, box-shadow 0.15s ease;
+  text-decoration: none;
+  
 }
 .primary-btn:hover {
-  filter: brightness(1.05);
+  transform: translateY(-3px);
+  box-shadow: 0 12px 30px rgba(47, 105, 160, 0.28);
+  text-decoration: none;
 }
 
-.socials{
-  display:flex;
-  justify-content:space-between;
-  width:100%;
-  padding:0 40px;
-  box-sizing:border-box;
-  margin-top:22px;
-  margin-bottom:30px;
+.socials {
+  display: flex;
+  gap: 18px;
+  justify-content: center;
+  margin-top: 20px;
+  margin-bottom: 30px;
 }
-.social{
-  width:60px;
-  height:60px;
-  border-radius:50%;
-  display:flex;
-  justify-content:center;
-  align-items:center;
-  font-size:28px;
-  color:#fff;
-  text-decoration:none;
-  font-weight:700;
-  transition:opacity 0.3s;
-  cursor:pointer;
-  border:none;
+.social-button {
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 24px;
+  color: #fff;
+  text-decoration: none;
+  font-weight: 700;
+  transition: opacity 0.3s, transform 0.15s;
+  cursor: pointer;
+  border: none;
+  
 }
-.social img{width:40px;height:auto;display:block}
-.social.apple{background-color:#000000}
-.social.fb{background-color:#3B5998}
-.social.google{background-color:#000000}
+.social-button img {
+  width: 36px;
+  height: auto;
+  display: block;
+}
+.social-button:hover {
+  transform: translateY(-2px);
+  opacity: 0.95;
+}
+.social-button.apple {
+  background-color: #000;
+}
+.social-button.facebook {
+  background-color: #3b5998;
+}
+.social-button.google {
+  background-color: #fff;
+  color: #000;
+}
+.social-button.google img {
+  filter: none;
+}
 
 .bg-illustration {
   position: absolute;
