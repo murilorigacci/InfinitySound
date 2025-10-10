@@ -1,32 +1,20 @@
 @import url('https://fonts.googleapis.com/css2?family=Paytone+One&display=swap');
 @import url('https://fonts.googleapis.com/css2?family=Days+One&display=swap');
 
-
 :root {
     --dark-blue: #0b0d22;
-    /* Cor de fundo aproximada */
     --text-color: #bec5cc;
-    /* Branco / Off-white */
-    --accent-color: #3c648d;
-    /* Azul para o botão de download */
+    --accent-color: #194e99;
     --font-family: 'days one';
 }
 
-* {
-    margin: 0;
-    padding: 0;
-    box-sizing: border-box;
-}
 
 body {
-    font-family: "Paytone One", sans-serif;
-    color: #fff;
-    background-color: #05061D;
-    background-image: url("../images/crianncas.png");
-    background-size: cover;
-    background-position: center;
-    background-attachment: fixed;
+    background-color: var(--dark-blue);
+    color: var(--text-color);
+    font-family: var(--font-family);
     line-height: 1.6;
+    overflow-x: hidden;
 }
 
 .container {
@@ -35,7 +23,6 @@ body {
     margin: 0 auto;
 }
 
-/* --- Header e Navegação --- */
 
 .header {
     padding: 20px 0;
@@ -50,25 +37,25 @@ body {
 .logo {
     display: flex;
     align-items: center;
-    gap: 10px;
+    font-size: 1.5rem;
+    font-weight: 700;
+    letter-spacing: 1px;
 }
 
 .logo img {
-    width: 350px;
-    height: auto;
-    padding: 20px;
+    height: 200px;
+    margin-right: 10px;
 }
 
-.logo span {
-    font-weight: bold;
-    color: white;
-    line-height: 1.1;
+.nav {
+    display: flex;
+    align-items: center;
+    gap: 18px;
 }
 
 .nav a {
     color: var(--text-color);
     text-decoration: none;
-    margin-left: 30px;
     font-size: 1rem;
     opacity: 0.8;
     transition: opacity 0.2s;
@@ -78,24 +65,26 @@ body {
     opacity: 1;
 }
 
-.btn-login {
-    font-family: 'Days One', sans-serif;
+
+/* Botão de login no menu: mesmo estilo usado em inicio.css */
+.login-btn {
     padding: 10px 18px;
     border: 1px solid #fff;
     background: transparent;
-    color: #bec5cc;
+    color: var(--text-color);
     border-radius: 6px;
     font-weight: bold;
     cursor: pointer;
+    text-decoration: none;
+    margin-left: px;
 }
 
-.btn-login:hover {
+.login-btn:hover {
     background-color: #173a5c73;
     border-color: #ffffff;
     color: #ffffff;
 }
 
-/* --- Seção Principal (Hero) --- */
 .decorative-images {
     position: absolute;
     width: 100%;
@@ -103,7 +92,6 @@ body {
     top: 0;
     left: 0;
     pointer-events: none;
-
 }
 
 .hero {
@@ -146,24 +134,27 @@ body {
     opacity: 1;
 }
 
-.btn-pergunta {
-    display: inline-block;
-    padding: 15px 25px;
-    background: #3f51b5;
-    border-radius: 8px;
+.btn-pergunte {
+    background-color: var(--accent-color);
+    color: var(--text-color);
     text-decoration: none;
-    color: #fff;
-    font-weight: bold;
-    transition: 0.3s;
-    font-family: "Days One", sans-serif;
+    padding: 15px 30px;
+    border-radius: 8px;
+    font-size: 1.1rem;
+    font-weight: 600;
+    display: block;
+    width: fit-content;
+    margin: 20px auto 0;
+    align-items: center;
+    transition: background-color 0.2s;
 }
 
-.btn-pergunta:hover {
+.btn-pergunte:hover {
     background-color: #5780a3;
     color: #dadfe6;
 }
 
-.btn-download .icon {
+.btn-pergunte .icon {
     font-size: 1.2rem;
     margin-right: 10px;
     line-height: 1;
@@ -171,16 +162,16 @@ body {
 
 .character-flutuante-e-mockup {
     position: absolute;
-    bottom: 0;
-    left: 20px;
-    width: 900px;
-
+    right:1000px ;
+    top: 15%;
+    width: 1000px;
+    margin-left: 250px;
 }
 
 .character-capa {
     position: absolute;
     bottom: 0;
-    left: 20px;
+    left: 30%;
     width: 200px;
     z-index: 5;
 }
