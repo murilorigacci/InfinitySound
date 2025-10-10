@@ -4,7 +4,7 @@
 :root {
     --dark-blue: #0b0d22; 
     --text-color: #cfd6dd;
-    --accent-color: #3d6892;
+    --accent-color: #3c648d;
     --font-family: 'days one';
 }
 
@@ -15,7 +15,7 @@
 }
 
 body {
-  background: linear-gradient(135deg, #090b1d 0%, #010407 100%);
+  background: linear-gradient(135deg, #0b0d22 0%, #010407 100%);
   color: #f0f0f0;
   font-family: "days One", sans-serif;
 }
@@ -69,31 +69,14 @@ body {
   border-radius: 6px;
   font-weight: bold;
   cursor: pointer;
+  text-decoration: none;
 }
 
 .login-btn:hover {
   background-color: #173a5c73;
   border-color: #ffffff;
   color: #ffffff;
-}
-
-.nav-btn {
-  font-family: "Days One", sans-serif;
-  padding: 8px 14px;
-  border: 1px solid transparent;
-  background: transparent;
-  color: #cccccc;
-  border-radius: 6px;
-  font-weight: 600;
-  cursor: pointer;
-  margin-left: 8px;
-  text-decoration: none;
-}
-
-.nav-btn:hover {
-  color: #ffffff;
-  border-color: rgba(255,255,255,0.08);
-  background-color: rgba(255,255,255,0.02);
+  text-decoration: none;  
 }
 
 .hero {

@@ -103,72 +103,108 @@ h2 {
     color: #C0E0FF;
 }
 
+/* Prominent register CTA */
+.register-btn {
+    display: inline-block;
+    padding: 12px 24px;
+    background: linear-gradient(90deg,#2f69a0,#5aa0e6);
+    color: #fff;
+    border-radius: 999px;
+    font-weight: 700;
+    text-decoration: none;
+    box-shadow: 0 8px 20px rgba(47,105,160,0.25);
+    transition: transform 0.15s ease, box-shadow 0.15s ease;
+}
+.register-btn:hover { transform: translateY(-3px); box-shadow: 0 12px 30px rgba(47,105,160,0.28); }
 /* --- Botão Principal de Login --- */
 .login-button {
-    width: 100%;
-    padding: 15px;
-    border: none;
-    border-radius: 8px;
-    background-color: #2F69A0; /* Azul do botão */
-    color: white;
-    font-size: 18px;
-    font-weight: bold;
+    display: inline-block;
+    padding: 10px 18px;
+    border: 1px solid #fff;
+    background: transparent;
+    color: #bec5cc;
+    border-radius: 6px;
+    font-size: 16px;
+    font-weight: 700;
     cursor: pointer;
-    margin-bottom: 25px;
-    transition: background-color 0.3s;
+    margin: 0 auto 18px;
+    text-decoration: none;
+    transition: background-color 0.25s, transform 0.12s, color 0.2s;
 }
 
 .login-button:hover {
-    background-color: #3A80C0;
+    background-color: #173a5c73;
+    border-color: #ffffff;
+    color: #ffffff;
 }
 
 /* --- Botões de Login Social (Apple, Facebook, Google) --- */
 .social-login {
     display: flex;
-    justify-content: space-between;
-    padding: 0 40px; /* Adiciona um espaçamento nas laterais do grupo de botões */
-    margin-bottom: 30px;
+    gap: 18px;
+    justify-content: center; /* centraliza os botões */
+    align-items: center;
+    margin: 20px 0 30px;
 }
 
 .social-button {
-    width: 60px;
-    height: 60px;
+    width: 48px;
+    height: 48px;
     border-radius: 50%; /* Faz o botão ser redondo */
     display: flex;
     justify-content: center;
     align-items: center;
-    font-size: 28px; /* Tamanho dos ícones */
+    font-size: 20px; /* ajuste do tamanho interno */
     color: white;
     text-decoration: none;
     font-weight: bold;
     transition: opacity 0.3s;
 }
-.social-button img{
-    width: 40px;    
+
+.social-login {
+    display: flex;
+    gap: 18px;
+    justify-content: center; /* centraliza os botões */
+    align-items: center;
+    margin: 20px 0 30px;
 }
 
-.social-button:hover {
-    opacity: 0.8;
-}
-
-/* Cores específicas dos botões sociais */
-.apple { background-color: #000000; }
-.facebook { background-color: #3B5998; }
-.google { background-color: #000000; }
-
-/* --- Link "cadastrar-se" --- */
-.register-link a {
+.social-button {
+    width: 48px;
+    height: 48px;
+    border-radius: 50%;
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 20px;
     color: white;
     text-decoration: none;
-    font-size: 16px;
-    transition: color 0.3s;
+    font-weight: bold;
+    transition: opacity 0.3s, transform 0.15s;
+    text-decoration: none;
+}
+.social-button img{
+    width: 28px;
+    height: auto;
+    display: block;
+}
+.social-button:hover {
+    opacity: 0.9;
+    transform: translateY(-2px);
+}
+.social-button.apple { background-color: #000000; }
+.social-button.facebook { background-color: #3B5998; }
+.social-button.google { background-color: #ffffff; color: #000; }
+
+.register-link {
+    text-align: center;
+    margin-top: 8px;
 }
 
-.register-link a:hover {
-    color: #8CC0FF;
+@media (max-width: 480px) {
+    .social-button { width: 40px; height: 40px; }
+    .social-button img { width: 22px; }
 }
-
-/* --- Ilustração (Apenas Placeholder, pois requer imagens) --- */
 .illustration-overlay {
     position: absolute;
     top: 0;
