@@ -2,10 +2,10 @@
 @import url("https://fonts.googleapis.com/css2?family=Days+One&display=swap");
 
 :root {
-    --dark-blue: #0b0d22; 
-    --text-color: #cfd6dd;
-    --accent-color: #3c648d;
-    --font-family: 'days one';
+  --dark-blue: #0b0d22;
+  --text-color: #cfd6dd;
+  --accent-color: #3c648d;
+  --font-family: 'days one';
 }
 
 * {
@@ -76,7 +76,7 @@ body {
   background-color: #173a5c73;
   border-color: #ffffff;
   color: #ffffff;
-  text-decoration: none;  
+  text-decoration: none;
 }
 
 .hero {
@@ -114,6 +114,6 @@ body {
 
 .hero-imagens img {
   width: 80rem;
- margin-top: -22rem;
+  margin-top: -22rem;
   margin-left: 30rem;
 }

@@ -3,9 +3,12 @@
 
 
 :root {
-    --dark-blue: #0b0d22; /* Cor de fundo aproximada */
-    --text-color: #bec5cc; /* Branco / Off-white */
-    --accent-color: #3c648d; /* Azul para o botão de download */
+    --dark-blue: #0b0d22;
+    /* Cor de fundo aproximada */
+    --text-color: #bec5cc;
+    /* Branco / Off-white */
+    --accent-color: #3c648d;
+    /* Azul para o botão de download */
     --font-family: 'days one';
 }
 
@@ -13,8 +16,9 @@
     margin: 0;
     padding: 0;
     box-sizing: border-box;
-  }
-  body {
+}
+
+body {
     font-family: "Paytone One", sans-serif;
     color: #fff;
     background-color: #05061D;
@@ -23,7 +27,7 @@
     background-position: center;
     background-attachment: fixed;
     line-height: 1.6;
-  }
+}
 
 .container {
     width: 90%;
@@ -47,13 +51,13 @@
     display: flex;
     align-items: center;
     gap: 10px;
-  }
-  
-  .logo img {
+}
+
+.logo img {
     width: 350px;
     height: auto;
     padding: 20px;
-  }
+}
 
 .logo span {
     font-weight: bold;
@@ -83,7 +87,8 @@
     border-radius: 6px;
     font-weight: bold;
     cursor: pointer;
-  }
+}
+
 .btn-login:hover {
     background-color: #173a5c73;
     border-color: #ffffff;
@@ -98,7 +103,7 @@
     top: 0;
     left: 0;
     pointer-events: none;
-    
+
 }
 
 .hero {
@@ -107,7 +112,7 @@
     position: relative;
     margin-left: 50%;
     text-align: center;
-    
+
 }
 
 .hero-content {
@@ -151,7 +156,7 @@
     font-weight: bold;
     transition: 0.3s;
     font-family: "Days One", sans-serif;
-  }
+}
 
 .btn-pergunta:hover {
     background-color: #5780a3;
@@ -165,17 +170,17 @@
 }
 
 .character-flutuante-e-mockup {
-   position: absolute;
+    position: absolute;
     bottom: 0;
-    left: 20px; 
+    left: 20px;
     width: 900px;
-    
+
 }
 
 .character-capa {
     position: absolute;
     bottom: 0;
-    left: 20px; 
+    left: 20px;
     width: 200px;
     z-index: 5;
 }
