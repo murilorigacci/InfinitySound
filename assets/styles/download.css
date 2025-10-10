@@ -43,7 +43,7 @@ body {
 }
 
 .logo img {
-    height: 200px; 
+    height: 200px;
     margin-right: 10px;
 }
 
@@ -78,6 +78,7 @@ body {
     text-decoration: none;
     margin-left: px;
 }
+
 .login-btn:hover {
     background-color: #173a5c73;
     border-color: #ffffff;
@@ -99,7 +100,7 @@ body {
     position: relative;
     margin-left: 50%;
     text-align: center;
-    
+
 }
 
 .hero-content {
@@ -162,7 +163,7 @@ body {
 .character-flutuante-e-mockup {
     position: absolute;
     right: 100;
-    top: 15%; 
+    top: 15%;
     width: 600px;
     margin-left: 250px;
 }
@@ -170,7 +171,7 @@ body {
 .character-capa {
     position: absolute;
     bottom: 0;
-    left: 30%; 
+    left: 30%;
     width: 200px;
     z-index: 5;
 }
