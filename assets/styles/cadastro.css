@@ -106,11 +106,13 @@ body {
   justify-content: center;
   overflow: hidden;
 }
+
 .top-left-logo {
   position: absolute;
   left: 48px;
   top: 28px;
 }
+
 .top-left-logo img {
   width: 350px;
   height: auto;
@@ -145,6 +147,7 @@ body {
   flex-direction: column;
   gap: 14px;
 }
+
 .register-form input {
   width: 100%;
   padding: 14px 18px;
@@ -154,6 +157,7 @@ body {
   color: #eaf0f7;
   font-size: 15px;
 }
+
 .register-form input::placeholder {
   color: rgba(234, 240, 247, 0.6);
 }
@@ -174,8 +178,9 @@ body {
   text-align: center;
   transition: transform 0.15s ease, box-shadow 0.15s ease;
   text-decoration: none;
-  
+
 }
+
 .primary-btn:hover {
   transform: translateY(-3px);
   box-shadow: 0 12px 30px rgba(47, 105, 160, 0.28);
@@ -189,6 +194,7 @@ body {
   margin-top: 20px;
   margin-bottom: 30px;
 }
+
 .social-button {
   width: 60px;
   height: 60px;
@@ -203,27 +209,33 @@ body {
   transition: opacity 0.3s, transform 0.15s;
   cursor: pointer;
   border: none;
-  
+
 }
+
 .social-button img {
   width: 36px;
   height: auto;
   display: block;
 }
+
 .social-button:hover {
   transform: translateY(-2px);
   opacity: 0.95;
 }
+
 .social-button.apple {
   background-color: #000;
 }
+
 .social-button.facebook {
   background-color: #3b5998;
 }
+
 .social-button.google {
   background-color: #fff;
   color: #000;
 }
+
 .social-button.google img {
   filter: none;
 }
@@ -246,15 +258,19 @@ body {
   .card {
     padding: 28px 20px;
   }
+
   .top-left-logo {
     left: 18px;
   }
+
   .register-form input {
     padding: 12px;
   }
+
   .social {
     padding: 8px 12px;
   }
+
   .navbar {
     padding: 10px 20px;
   }

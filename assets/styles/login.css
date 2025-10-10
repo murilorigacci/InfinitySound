@@ -1,12 +1,11 @@
+@import url('https://fonts.googleapis.com/css2?family=Paytone+One&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Days+One&display=swap');
 
- @import url('https://fonts.googleapis.com/css2?family=Paytone+One&display=swap');
- @import url('https://fonts.googleapis.com/css2?family=Days+One&display=swap');
-
- * {
+* {
     margin: 0;
     padding: 0;
     box-sizing: border-box;
- }
+}
 
 body {
     /* Fundo escuro roxo/azul profundo */
@@ -15,11 +14,14 @@ body {
     background-size: cover;
     background-position: center;
     background-repeat: no-repeat;
-    color: #E0E0E0; /* Cor de texto padrão claro */
+    color: #E0E0E0;
+    /* Cor de texto padrão claro */
     font-family: days one, sans-serif;
     display: flex;
-    justify-content: center; /* Centraliza horizontalmente */
-    align-items: center; /* Centraliza verticalmente */
+    justify-content: center;
+    /* Centraliza horizontalmente */
+    align-items: center;
+    /* Centraliza verticalmente */
     min-height: 100vh;
 }
 
@@ -33,7 +35,8 @@ body {
     font-size: 24px;
     font-weight: bold;
     color: rgb(0, 0, 0);
-    z-index: 20; /* Garante que fique acima de tudo */
+    z-index: 20;
+    /* Garante que fique acima de tudo */
 }
 
 
@@ -46,7 +49,7 @@ body {
 
 /* --- Container de Login --- */
 .login-container {
-   font-family: paytone one, sans-serif;
+    font-family: paytone one, sans-serif;
     background-color: rgba(22, 22, 70, 0.85);
     border-radius: 15px;
     padding: 40px;
@@ -83,7 +86,8 @@ h2 {
 }
 
 .input-group input::placeholder {
-    color: #B0B0C0; /* Cor do placeholder */
+    color: #B0B0C0;
+    /* Cor do placeholder */
 }
 
 /* --- Link "Forgot Password?" --- */
@@ -93,7 +97,8 @@ h2 {
 }
 
 .forgot-password a {
-    color: #8CC0FF; /* Azul claro para o link */
+    color: #8CC0FF;
+    /* Azul claro para o link */
     text-decoration: none;
     font-size: 14px;
     transition: color 0.3s;
@@ -107,15 +112,20 @@ h2 {
 .register-btn {
     display: inline-block;
     padding: 12px 24px;
-    background: linear-gradient(90deg,#2f69a0,#5aa0e6);
+    background: linear-gradient(90deg, #2f69a0, #5aa0e6);
     color: #fff;
     border-radius: 999px;
     font-weight: 700;
     text-decoration: none;
-    box-shadow: 0 8px 20px rgba(47,105,160,0.25);
+    box-shadow: 0 8px 20px rgba(47, 105, 160, 0.25);
     transition: transform 0.15s ease, box-shadow 0.15s ease;
 }
-.register-btn:hover { transform: translateY(-3px); box-shadow: 0 12px 30px rgba(47,105,160,0.28); }
+
+.register-btn:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 12px 30px rgba(47, 105, 160, 0.28);
+}
+
 /* --- Botão Principal de Login --- */
 .login-button {
     display: inline-block;
@@ -142,7 +152,8 @@ h2 {
 .social-login {
     display: flex;
     gap: 18px;
-    justify-content: center; /* centraliza os botões */
+    justify-content: center;
+    /* centraliza os botões */
     align-items: center;
     margin: 20px 0 30px;
 }
@@ -150,11 +161,13 @@ h2 {
 .social-button {
     width: 48px;
     height: 48px;
-    border-radius: 50%; /* Faz o botão ser redondo */
+    border-radius: 50%;
+    /* Faz o botão ser redondo */
     display: flex;
     justify-content: center;
     align-items: center;
-    font-size: 20px; /* ajuste do tamanho interno */
+    font-size: 20px;
+    /* ajuste do tamanho interno */
     color: white;
     text-decoration: none;
     font-weight: bold;
@@ -164,7 +177,8 @@ h2 {
 .social-login {
     display: flex;
     gap: 18px;
-    justify-content: center; /* centraliza os botões */
+    justify-content: center;
+    /* centraliza os botões */
     align-items: center;
     margin: 20px 0 30px;
 }
@@ -183,18 +197,30 @@ h2 {
     transition: opacity 0.3s, transform 0.15s;
     text-decoration: none;
 }
-.social-button img{
+
+.social-button img {
     width: 28px;
     height: auto;
     display: block;
 }
+
 .social-button:hover {
     opacity: 0.9;
     transform: translateY(-2px);
 }
-.social-button.apple { background-color: #000000; }
-.social-button.facebook { background-color: #3B5998; }
-.social-button.google { background-color: #ffffff; color: #000; }
+
+.social-button.apple {
+    background-color: #000000;
+}
+
+.social-button.facebook {
+    background-color: #3B5998;
+}
+
+.social-button.google {
+    background-color: #ffffff;
+    color: #000;
+}
 
 .register-link {
     text-align: center;
@@ -202,9 +228,16 @@ h2 {
 }
 
 @media (max-width: 480px) {
-    .social-button { width: 40px; height: 40px; }
-    .social-button img { width: 22px; }
+    .social-button {
+        width: 40px;
+        height: 40px;
+    }
+
+    .social-button img {
+        width: 22px;
+    }
 }
+
 .illustration-overlay {
     position: absolute;
     top: 0;
