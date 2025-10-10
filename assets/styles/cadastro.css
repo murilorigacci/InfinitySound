@@ -26,11 +26,8 @@ body {
   background-image: url('../images/fundo-azul.png');
   background-size: cover;
   background-position: center;
-  background-repeat: no-repeat;
-  color: #e0e0e0;
-  font-family: var(--font-family);
+  background-repeat: no-repe
 }
-
 .navbar {
   display: flex;
   justify-content: space-between;
