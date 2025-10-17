@@ -18,48 +18,63 @@ body {
   line-height: 1.6;
 }
 
-/* Cabeçalho */
-header {
+.navbar {
   display: flex;
   justify-content: space-between;
   align-items: center;
-  padding: 20px 60px;
-  position: fixed;
-  top: -100px;
-  left: 0;
-  width: 100%;
+  padding: 10px 60px;
+  background-color: transparent;
 }
 
 .logo {
   display: flex;
   align-items: center;
   gap: 10px;
+}
+
+.logo img {
+  width: 350px;
+  height: auto;
+  padding: 20px;
+}
+
+.logo span {
   font-weight: bold;
-  font-size: 1.2rem;
+  color: white;
+  line-height: 1.1;
 }
 
-nav ul {
-  display: flex;
-  list-style: none;
-  gap: 25px;
-  font-family: "Days One", sans-serif;
-}
-
-nav a {
+.menu a {
+  color: #cccccc;
+  margin: 0 20px;
   text-decoration: none;
-  color: #fff;
-  transition: 0.3s;
-  font-family: "Days One", sans-serif;
+  font-weight: 500;
+  font-family: "Days One";
+  opacity: 0.8;
+  transition: opacity 0.2s;
 }
 
-nav a:hover {
-  color: #4b8dff;
+.menu a:hover {
+  color: #ffffff;
 }
 
-.btn-login {
-  padding: 5px 12px;
+.login-btn {
+  font-family: 'Days One', sans-serif;
+  padding: 10px 18px;
   border: 1px solid #fff;
-  border-radius: 5px;
+  background: transparent;
+  color: #bec5cc;
+  border-radius: 6px;
+  font-weight: bold;
+  cursor: pointer;
+  text-decoration: none;
+}
+
+.login-btn:hover {
+  background-color: #173a5c73;
+  border-color: #ffffff;
+  color: #ffffff;
+  text-decoration: none;
 }
 
 /* Seção Quem Somos */
